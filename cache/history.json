@@ -2,26 +2,26 @@
   "items": {
     "8dd895f20081": {
       "firstSeen": 1779288344794,
-      "lastSeen": 1796356707575,
-      "count": 216,
+      "lastSeen": 1796443105810,
+      "count": 217,
       "title": "[affaan-m/ECC] The agent harness performance optimization system. Skills, instincts, memory, securit"
     },
     "c4226b4c03ee": {
       "firstSeen": 1779288344794,
-      "lastSeen": 1796356707575,
-      "count": 217,
+      "lastSeen": 1796443105810,
+      "count": 218,
       "title": "[thedotmack/claude-mem] Persistent Context Across Sessions for Every Agent –  Captures everything yo"
     },
     "e4f9223f5cc0": {
       "firstSeen": 1779288344794,
-      "lastSeen": 1796356707575,
-      "count": 217,
+      "lastSeen": 1796443105810,
+      "count": 218,
       "title": "[shanraisshan/claude-code-best-practice] from vibe coding to agentic engineering - practice makes cl"
     },
     "a15bca80d84b": {
       "firstSeen": 1783051106348,
-      "lastSeen": 1796356707575,
-      "count": 171,
+      "lastSeen": 1796443105810,
+      "count": 172,
       "title": "[hesreallyhim/awesome-claude-code] A hand-picked collection of the finest of resources for the most "
     },
     "eec2c3d676f9": {
@@ -32,20 +32,20 @@
     },
     "ac8b227c14fb": {
       "firstSeen": 1792382303762,
-      "lastSeen": 1796356707575,
-      "count": 60,
+      "lastSeen": 1796443105810,
+      "count": 61,
       "title": "Public Benefit Fund"
     },
     "bccd1749fc2f": {
       "firstSeen": 1792555100866,
-      "lastSeen": 1796356707575,
-      "count": 58,
+      "lastSeen": 1796443105810,
+      "count": 59,
       "title": "Announcements"
     },
     "9f034b639487": {
       "firstSeen": 1792555100866,
-      "lastSeen": 1796356707575,
-      "count": 58,
+      "lastSeen": 1796443105810,
+      "count": 59,
       "title": "Features"
     },
     "1fa55a84548e": {
@@ -62,8 +62,8 @@
     },
     "ea77d25445ff": {
       "firstSeen": 1793073501104,
-      "lastSeen": 1796356707575,
-      "count": 52,
+      "lastSeen": 1796443105810,
+      "count": 53,
       "title": "S1 Sec"
     },
     "ccc44ce7cfab": {
@@ -71,12 +71,6 @@
       "lastSeen": 1795459923421,
       "count": 21,
       "title": "Anthropic IPO: What investors should know about buying in"
-    },
-    "fd32e4f5c9f6": {
-      "firstSeen": 1793159902036,
-      "lastSeen": 1795147104272,
-      "count": 30,
-      "title": "Expanding Partnership Gsa"
     },
     "2cbb1053f081": {
       "firstSeen": 1793246303010,
@@ -92,8 +86,8 @@
     },
     "0d82ac447850": {
       "firstSeen": 1794023903385,
-      "lastSeen": 1796356707575,
-      "count": 40,
+      "lastSeen": 1796443105810,
+      "count": 41,
       "title": "[asgeirtj/system_prompts_leaks] Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidde"
     },
     "21046a33c668": {
@@ -116,15 +110,9 @@
     },
     "f5cbc46b1579": {
       "firstSeen": 1794542303276,
-      "lastSeen": 1796356707575,
-      "count": 33,
+      "lastSeen": 1796443105810,
+      "count": 34,
       "title": "[anthropics/claude-plugins-official] Official, Anthropic-managed directory of high quality Claude Co"
-    },
-    "137537674ad6": {
-      "firstSeen": 1794542303276,
-      "lastSeen": 1795147104272,
-      "count": 12,
-      "title": "Anthropic launches ‘Claude for Manufacturing’"
     },
     "010253ddd3e6": {
       "firstSeen": 1794628705920,
@@ -132,83 +120,17 @@
       "count": 22,
       "title": "Anthropic Claude down: Why it said it was unable to authenticate code"
     },
-    "0daebed635be": {
-      "firstSeen": 1794628705920,
-      "lastSeen": 1795147104272,
-      "count": 2,
-      "title": "ALIS by Medtelligent Integrates with Anthropic’s Claude to Expand AI Access in Senior Living"
-    },
-    "3be6d75c59ca": {
-      "firstSeen": 1794628705920,
-      "lastSeen": 1795147104272,
-      "count": 6,
-      "title": "Anthropic investigates authentication errors hitting Claude AI and Claude Code"
-    },
-    "b1cb34a43a6b": {
-      "firstSeen": 1794628705920,
-      "lastSeen": 1795147104272,
-      "count": 10,
-      "title": "Anthropic's AI 'Claude' Joins Meetings, Aiming to Create Documents Alongside Minutes"
-    },
-    "5cccda21cd6f": {
-      "firstSeen": 1794628705920,
-      "lastSeen": 1795147104272,
-      "count": 8,
-      "title": "Is Claude down? Login errors hit claude.ai on Friday, and Anthropic says a fix is in"
-    },
-    "ecfecb16cf52": {
-      "firstSeen": 1794628705920,
-      "lastSeen": 1795147104272,
-      "count": 10,
-      "title": "Anthropic's Claude Hit by Widespread Login Failures Across Chat, Code and Console"
-    },
-    "1a9a6451ae52": {
-      "firstSeen": 1794628705921,
-      "lastSeen": 1795147104272,
-      "count": 10,
-      "title": "Anthropic’s Claude is experiencing a widespread outage, causing elevated errors (Update: Back up)"
-    },
-    "698dad439352": {
-      "firstSeen": 1794628705921,
-      "lastSeen": 1795147104272,
-      "count": 10,
-      "title": "Claude’s Duet agent is a little neurotic and surprisingly helpful"
-    },
     "63812411a183": {
       "firstSeen": 1794715104054,
       "lastSeen": 1795233503970,
       "count": 11,
       "title": "Anthropic: Mythos got Claude running on AMD chips in 3 days instead of months"
     },
-    "96154167db0e": {
-      "firstSeen": 1794715104054,
-      "lastSeen": 1795147104272,
-      "count": 10,
-      "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers"
-    },
     "f042b51419e6": {
       "firstSeen": 1794715104054,
       "lastSeen": 1795233503970,
       "count": 10,
       "title": "Anthropic says outdated prompting habits are slowing down Claude Opus 5.5"
-    },
-    "1ecaf355e4e7": {
-      "firstSeen": 1794715104054,
-      "lastSeen": 1795147104272,
-      "count": 9,
-      "title": "Building strong safety evaluations"
-    },
-    "71a4edda4a64": {
-      "firstSeen": 1794715104055,
-      "lastSeen": 1795147104272,
-      "count": 8,
-      "title": "Microsoft outage disrupts Claude AI for thousands"
-    },
-    "11c3364456e5": {
-      "firstSeen": 1794715104055,
-      "lastSeen": 1795147104272,
-      "count": 9,
-      "title": "Is Claude AI Down? Anthropic Confirms Authentication Issues Across Multiple Services"
     },
     "05eeabf77e12": {
       "firstSeen": 1794801504309,
@@ -221,18 +143,6 @@
       "lastSeen": 1795319902619,
       "count": 10,
       "title": "Anthropic's Claude Fable 5.2 doesn't generate images, it paints them"
-    },
-    "2b3b8390200a": {
-      "firstSeen": 1794801504310,
-      "lastSeen": 1795147104272,
-      "count": 8,
-      "title": "Claude AI hit by outage as users report login and access problems"
-    },
-    "c89d046decb7": {
-      "firstSeen": 1794801504310,
-      "lastSeen": 1795147104272,
-      "count": 8,
-      "title": "Claude down, login problems on claude.ai and Claude Code"
     },
     "c6bd64eb51e1": {
       "firstSeen": 1794801504310,
@@ -281,36 +191,6 @@
       "lastSeen": 1795406302037,
       "count": 10,
       "title": "Anthropic says Claude Mythos Preview cut AMD MI355X onboarding from up to 12 months to around three "
-    },
-    "abd7b24fd920": {
-      "firstSeen": 1794887904964,
-      "lastSeen": 1795147104272,
-      "count": 5,
-      "title": "An ‘unprecedented test of gullibility’: Why Anthropic’s US$1 trillion IPO is rattling Wall Street"
-    },
-    "8789e54dd52f": {
-      "firstSeen": 1794887904964,
-      "lastSeen": 1795147104272,
-      "count": 5,
-      "title": "Claude AI, Code, Console, and Cowork Are Down and Not Working In Latest Outage, Anthropic Confirms"
-    },
-    "0d93312a13b6": {
-      "firstSeen": 1794887904964,
-      "lastSeen": 1795147104272,
-      "count": 4,
-      "title": "Anthropic Claude AI down, Status update: Services including Claude API, Claude Code, connectors down"
-    },
-    "90b7701da66b": {
-      "firstSeen": 1794887904964,
-      "lastSeen": 1795147104272,
-      "count": 4,
-      "title": "Anthropic Investigates Login Problems for Claude.ai and Claude Code"
-    },
-    "6975b66b8168": {
-      "firstSeen": 1794887904964,
-      "lastSeen": 1795147104272,
-      "count": 4,
-      "title": "Claude AI is down: Anthropic investigates login failures as AI chatbot and coding tools face outage"
     },
     "2e80a6298aea": {
       "firstSeen": 1794933299538,
@@ -414,12 +294,6 @@
       "count": 10,
       "title": "Anthropic IPO: Expected Valuation, Timeline and Investment Options"
     },
-    "f769ebe8ee16": {
-      "firstSeen": 1795017812107,
-      "lastSeen": 1795147104273,
-      "count": 4,
-      "title": "Anthropic's Claude for Manufacturing plugs AI directly into factory software to automate industrial "
-    },
     "6a3b4f8c68e1": {
       "firstSeen": 1795017812107,
       "lastSeen": 1795492708629,
@@ -450,23 +324,11 @@
       "count": 6,
       "title": "Anthropic and the Monetization of Paradise"
     },
-    "3aab68b29aca": {
-      "firstSeen": 1795017812107,
-      "lastSeen": 1795147104273,
-      "count": 4,
-      "title": "Your guide to the people who matter at Anthropic"
-    },
     "b4d8bb407bfb": {
       "firstSeen": 1795017812107,
       "lastSeen": 1795544898139,
       "count": 3,
       "title": "Anthropic’s Claude completes a 16-hour human research job in under 3 hours"
-    },
-    "a41c1b64f82f": {
-      "firstSeen": 1795017812108,
-      "lastSeen": 1795147104273,
-      "count": 4,
-      "title": "monday.com Platinum Partner Workiflow Joins Anthropic's Claude Partner Network as Select Services Pa"
     },
     "85d119e2cb8e": {
       "firstSeen": 1795017812108,
@@ -488,8 +350,8 @@
     },
     "845132b78a38": {
       "firstSeen": 1795060702730,
-      "lastSeen": 1796356707575,
-      "count": 24,
+      "lastSeen": 1796443105810,
+      "count": 25,
       "title": "Anthropic Prices Initial Public Offering"
     },
     "a2d1a4f395c5": {
@@ -527,12 +389,6 @@
       "lastSeen": 1795579104634,
       "count": 7,
       "title": "Anthropic IPO raises over $81 billion in largest offering on record, topping SpaceX"
-    },
-    "43eef64d78df": {
-      "firstSeen": 1795060702730,
-      "lastSeen": 1795147104272,
-      "count": 3,
-      "title": "Anthropic Sells $81.3 Billion in Shares for a Record IPO"
     },
     "f7c28c3b3363": {
       "firstSeen": 1795060702730,
@@ -581,18 +437,6 @@
       "lastSeen": 1795579104633,
       "count": 10,
       "title": "Anthropic labeled ‘high risk’ as investors’ concerns rise pre-IPO"
-    },
-    "718f16c22fb0": {
-      "firstSeen": 1795060702731,
-      "lastSeen": 1795147104273,
-      "count": 3,
-      "title": "One of AI's most notorious 'doomers' stands to make billions in Anthropic's IPO"
-    },
-    "d31ab4a10842": {
-      "firstSeen": 1795060702731,
-      "lastSeen": 1795147104273,
-      "count": 3,
-      "title": "ANT stock update: Anthropic share price, stock trading time, and more for Claude maker’s much-hyped "
     },
     "b3a350d6b2cd": {
       "firstSeen": 1795060702731,
@@ -654,12 +498,6 @@
       "count": 11,
       "title": "Anthropic IPO Caps A Breakout Year For Its Claude Partner Network"
     },
-    "21ece2a6e815": {
-      "firstSeen": 1795104627313,
-      "lastSeen": 1795147104272,
-      "count": 2,
-      "title": "Is Wall Street all-in on AI? Anthropic goes public"
-    },
     "e08ffa91631c": {
       "firstSeen": 1795104627313,
       "lastSeen": 1795665505561,
@@ -690,18 +528,6 @@
       "count": 4,
       "title": "Anthropic raises USD 81.3 Billion in record-breaking IPO, valuing Claude maker at USD 1.5 trillion"
     },
-    "1ec8a827584c": {
-      "firstSeen": 1795104627313,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "As Anthropic IPOs, the AI hype gets a stress test"
-    },
-    "62e4baa27d2b": {
-      "firstSeen": 1795104627313,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "Anthropic investors’ shares rise ahead of Claude developer's record market debut (GOOGL:NASDAQ)"
-    },
     "bb9f514f9cfc": {
       "firstSeen": 1795104627313,
       "lastSeen": 1795319902620,
@@ -719,18 +545,6 @@
       "lastSeen": 1795713962442,
       "count": 6,
       "title": "Claude AI Stock: Anthropic IPO, Ticker & How to Buy"
-    },
-    "60b8e9d7b3bc": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104272,
-      "count": 2,
-      "title": "Anthropic raises $81.3 billion in record IPO, surpasses SpaceX with $1.5 trillion valuation | Hindus"
-    },
-    "711144271d87": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104272,
-      "count": 2,
-      "title": "Tech and AI Stocks Rise on Anthropic’s Nasdaq Debut"
     },
     "6a96adee78dc": {
       "firstSeen": 1795104627314,
@@ -750,41 +564,11 @@
       "count": 4,
       "title": "How high could Anthropic stock fly in 2027?"
     },
-    "177a7b4be549": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "Anthropic's IPO signals a new (old) tech era"
-    },
-    "0d8b1b8360c9": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "Anthropic’s AI advances trigger new safety fears on eve of IPO"
-    },
-    "753959ece45d": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "Anthropic IPO — Maker of Claude Breaks Records With Massive Nasdaq Debut"
-    },
     "5189060a0c97": {
       "firstSeen": 1795104627314,
       "lastSeen": 1795544898138,
       "count": 5,
       "title": "Anthropic Is Pushing New Products, and Big Discounts, to Justify Its Huge Valuation"
-    },
-    "820e98c71536": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "Anthropic Raises $107.3 Billion to Top SpaceX’s Record Debut"
-    },
-    "73cb0f565d5d": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "Anthropic completes its IPO and joins the ranks of the most valuable corporations"
     },
     "031f161d7d7c": {
       "firstSeen": 1795104627314,
@@ -798,36 +582,6 @@
       "count": 4,
       "title": "Claude User Claims Anthropic Violated Illinois Biometric Privacy Law 11/19/2026"
     },
-    "b6d43dca02a3": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "Anthropic raises record $81.3 billion in historic IPO, reaches $1.5 trillion valuation"
-    },
-    "77c04dd9ff25": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "Anthropic Adds Code Mode To Claude Code For Chained JavaScript Tool Calls"
-    },
-    "02eed7fb07f7": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "Anthropic's $81.3 billion IPO shatters SpaceX's record as rising rates and political headwinds shake"
-    },
-    "a868021b58db": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "Anthropic, maker of Claude, debuts on Nasdaq after the largest IPO in history"
-    },
-    "5e93c8bb7a60": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "Anthropic’s IPO puts AI’s circular financing boom to the test"
-    },
     "f6fad529d294": {
       "firstSeen": 1795104627314,
       "lastSeen": 1795628541877,
@@ -839,12 +593,6 @@
       "lastSeen": 1795319902621,
       "count": 4,
       "title": "Sam Altman罕见发声：我不担心Anthropic先上市，市场上不缺投资者"
-    },
-    "5a09d4bb7a4f": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795147104273,
-      "count": 2,
-      "title": "从业者正在对 Anthropic “没人需要 Claude Code 心理模型”的说法进行验证"
     },
     "68718613d24d": {
       "firstSeen": 1795147104271,
@@ -888,18 +636,6 @@
       "count": 8,
       "title": "Anthropic IPO breaks records on Nasdaq debut: Claude AI service valued near $1.8T"
     },
-    "e5be9c10fd2e": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "The seven people who left OpenAI to create Anthropic in 2021 now each hold stakes worth tens of bill"
-    },
-    "37fafcf1b467": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "‘Misanthropic and evil’: Elon Musk’s SpaceX may get up to $120.5 billion from Anthropic, the AI lab "
-    },
     "cbab926e87ec": {
       "firstSeen": 1795147104272,
       "lastSeen": 1795628541877,
@@ -930,41 +666,17 @@
       "count": 3,
       "title": "Amazon’s $18B bet on Anthropic tops $200B, for a moment, in the Claude maker’s historic market debut"
     },
-    "e2831ae2f930": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic Closes Up 17% at $97.17 in Hot AI IPO Debut"
-    },
-    "29ff85507d9c": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic Raises US$81 Billion in Record AI IPO"
-    },
     "a44c67682882": {
       "firstSeen": 1795147104272,
       "lastSeen": 1795233503971,
       "count": 2,
       "title": "Anthropic instantly became one of the world’s most valuable public companies after its stock market "
     },
-    "552e2959ebc5": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "What Anthropic’s record $81 billion IPO means for Gulf investors - Al-Monitor"
-    },
     "d2985bfc0f60": {
       "firstSeen": 1795147104272,
       "lastSeen": 1795233503971,
       "count": 2,
       "title": "Anthropic: AI company behind Claude chatbot value rises above $2 trillion in stock market offering"
-    },
-    "71e2606316fc": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Claude Chat Reported to FBI? Claimed vs Verified (2026)"
     },
     "fd77c2a388fa": {
       "firstSeen": 1795147104272,
@@ -978,23 +690,11 @@
       "count": 2,
       "title": "Anthropic tops SpaceX in epic market debut"
     },
-    "dc4fc828025b": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic storms onto Wall Street, tops $2T after record-breaking IPO"
-    },
     "e2c8b6f344c8": {
       "firstSeen": 1795147104272,
       "lastSeen": 1795713962442,
       "count": 5,
       "title": "Anthropic IPO: Claude Maker Opens at $111.50 in Record Nasdaq Debut"
-    },
-    "32bbcaad2706": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic prices record $81.3 billion IPO ahead of Nasdaq debut | ETIH EdTech News"
     },
     "00f79e023af6": {
       "firstSeen": 1795147104272,
@@ -1002,137 +702,11 @@
       "count": 2,
       "title": "Anthropic pulled off the biggest IPO ever. What that means, by the numbers."
     },
-    "77500ce60269": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "$107B isn’t enough? Anthropic CEO eyes debt binge just hours after blockbuster IPO"
-    },
-    "fae981fe1e14": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Dario Amodei Takes Anthropic to Wall Street in Record $81 Billion IPO"
-    },
-    "db6fc1f1b6c9": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic Drops Below IPO Opening Price, Claude Faces Sudden Performance Degradation on Launch Day: "
-    },
-    "41907f04a41f": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic eclipses SpaceX with record $3 trillion market debut"
-    },
-    "f0b1b5db77be": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic shares list at 34% premium on Nasdaq, valuation surges to $2 trillion"
-    },
-    "18f5ea7e822a": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic, developer of Claude AI, makes stellar stock market debut, hits $2 trillion valuation"
-    },
-    "eb297f9f75a8": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic shares rise in record IPO as profitability concerns persist"
-    },
-    "f28158237ae2": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "#e4mXplains: Anthropic's $2 trillion moment and the question of enterprise AI's staying power"
-    },
-    "b185f90a5853": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic soars past $3 trillion valuation as it begins trading in the biggest IPO on record"
-    },
-    "1869c2f851ec": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic soars in record Wall Street debut - HESPRESS English"
-    },
-    "e44ee5ab5511": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "From $124 million to $2 trillion: Anthropic's five-year journey to a historic IPO"
-    },
-    "c9f8aaccfa3f": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic shares surge over 30% in world's biggest IPO, valuation tops $2 trillion"
-    },
-    "7963074e6402": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Claude AI Review 2026: Models, Features, Pricing, Pros and Cons"
-    },
-    "ad91dba0a0b1": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic IPO: Claude AI Maker Raises $81.3 Billion in Reco…"
-    },
-    "0f6f6ef08b2b": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Nasdaq Falls to 23,879.20 as Anthropic Jumps 17% in Trading Debut and Apple Develops Its Own AI Agen"
-    },
-    "ad9749468bd6": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic Hits $2.1 Trillion Valuation In Nasdaq Debut, Raises $81 Billion"
-    },
-    "84a8dd13d805": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic Stock Is Finally Here. What It Means for AI, According to Dan Ives"
-    },
-    "50b68c87e3e7": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic Stock Attracts Over $1 Billion in Retail Trading. Here’s What’s Happening"
-    },
-    "eea580272a72": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Anthropic's record-breaking IPO fails to calm AI fears: Shares soar 17%, but Asian markets tumble"
-    },
-    "cabfa13b0c35": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795147104272,
-      "count": 1,
-      "title": "Meet the miso-making engineer behind Anthropic’s biggest hit product | CNN Business"
-    },
     "86ca5cdc27c8": {
       "firstSeen": 1795147104272,
       "lastSeen": 1795665505561,
       "count": 5,
       "title": "Should You Buy Anthropic Stock Now That It's Public?"
-    },
-    "21cefcd6a8dc": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "Anthropic IPO details: Price, valuation, stock ticker, more"
     },
     "b15d6ead6377": {
       "firstSeen": 1795147104273,
@@ -1151,12 +725,6 @@
       "lastSeen": 1795628541876,
       "count": 5,
       "title": "Anthropic passed the IPO test. Now comes the hard part."
-    },
-    "533642838ed9": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "Amazon and Google will own nearly 30% of Anthropic after today’s IPO, netting a roughly $260 billion"
     },
     "02863b5dd214": {
       "firstSeen": 1795147104273,
@@ -1188,77 +756,17 @@
       "count": 4,
       "title": "Anthropic IPO — Claude Developer Closes First Day at $97.17"
     },
-    "cd9c54f7f545": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "AI giant Anthropic shares set to trade after record-breaking IPO"
-    },
     "77c4cafd2aec": {
       "firstSeen": 1795147104273,
       "lastSeen": 1795233503970,
       "count": 2,
       "title": "Anthropic Marks its IPO at Nasdaq"
     },
-    "83e6b613a8af": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "Anthropic soars 34% on its stock market debut and nears a valuation of $2 trillion"
-    },
     "23d2fcb6d7cf": {
       "firstSeen": 1795147104273,
       "lastSeen": 1795628541877,
       "count": 4,
       "title": "What to Know About Anthropic’s Record-Setting IPO"
-    },
-    "04be43b11992": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "Eight Thoughts On Anthropic’s IPO (And What Comes Next)"
-    },
-    "dbc7adf4945c": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "Anthropic begins trading in the biggest IPO on record despite the many fears surrounding AI"
-    },
-    "341ceaa5949c": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "Following Anthropic's Massive IPO, This Is the Number AI Leaders Are Watching Carefully—And It's Not"
-    },
-    "de726bd9b10b": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "Anthropic's $2 trln IPO may be last hurrah"
-    },
-    "dd5bf5d664dc": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "Anthropic Shares Retreat After Record-Breaking $81 Billion IPO"
-    },
-    "d87d38bb5b24": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "Anthropic IPO: ANT Stock Opens at $111.50 After Record $81.3 Billion Offering"
-    },
-    "d87aef48af32": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "Anthropic to begin trading after big debut"
-    },
-    "2e223f09dbd9": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "Anthropic’s Claude Fable 5.2 takes the top spot on Code Arena’s WebDev leaderboard"
     },
     "20b991734528": {
       "firstSeen": 1795147104273,
@@ -1283,18 +791,6 @@
       "lastSeen": 1795492708629,
       "count": 2,
       "title": "Anthropic’s IPO could deliver $156B to charity"
-    },
-    "a8ee7ca33f34": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price"
-    },
-    "d14ab0a45844": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795147104273,
-      "count": 1,
-      "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development"
     },
     "48ceb45d23c7": {
       "firstSeen": 1795147104273,
@@ -1328,8 +824,8 @@
     },
     "0ecbe4a51430": {
       "firstSeen": 1795233503970,
-      "lastSeen": 1796356707575,
-      "count": 21,
+      "lastSeen": 1796443105810,
+      "count": 22,
       "title": "Ipo Close"
     },
     "3d4e22442c89": {
@@ -3566,20 +3062,20 @@
     },
     "8832809a01dc": {
       "firstSeen": 1795924706269,
-      "lastSeen": 1796356707575,
-      "count": 8,
+      "lastSeen": 1796443105810,
+      "count": 9,
       "title": "Anthropic: Claude has not been trained to sabotage work"
     },
     "3182de30a4ab": {
       "firstSeen": 1795924706269,
-      "lastSeen": 1796356707575,
-      "count": 8,
+      "lastSeen": 1796443105810,
+      "count": 9,
       "title": "Claude Code wastes millions of tokens for \"Waiting\" notifications"
     },
     "69a356ebc68c": {
       "firstSeen": 1795924706269,
-      "lastSeen": 1796356707575,
-      "count": 8,
+      "lastSeen": 1796443105810,
+      "count": 9,
       "title": "Refusals and Fallback of Anthropic Models"
     },
     "460c639d012d": {
@@ -3590,8 +3086,8 @@
     },
     "9f142b9ed516": {
       "firstSeen": 1795924706269,
-      "lastSeen": 1796356707575,
-      "count": 8,
+      "lastSeen": 1796443105810,
+      "count": 9,
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’"
     },
     "e4d844690bad": {
@@ -3614,8 +3110,8 @@
     },
     "df6c67d9ecd9": {
       "firstSeen": 1795924706270,
-      "lastSeen": 1796183903757,
-      "count": 5,
+      "lastSeen": 1796443105810,
+      "count": 6,
       "title": "Dating company CEO tells Anthropic Claude: Do not impose your ideology and morals on us, after the A"
     },
     "12e8c11b1605": {
@@ -3626,8 +3122,8 @@
     },
     "032ecc088ca2": {
       "firstSeen": 1795924706270,
-      "lastSeen": 1796356707575,
-      "count": 7,
+      "lastSeen": 1796443105810,
+      "count": 8,
       "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy"
     },
     "c1392c661ce7": {
@@ -3794,8 +3290,8 @@
     },
     "67a746a2f22e": {
       "firstSeen": 1796011132096,
-      "lastSeen": 1796356707575,
-      "count": 7,
+      "lastSeen": 1796443105810,
+      "count": 8,
       "title": "Anthropic Denies Claude Sabotaged Code, Attributes Errors to 'Overcaution'"
     },
     "906e97643bd0": {
@@ -3812,8 +3308,8 @@
     },
     "9449cb01995b": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903757,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs"
     },
     "4019558c8370": {
@@ -3824,8 +3320,8 @@
     },
     "e659a6085a7a": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796356707575,
-      "count": 3,
+      "lastSeen": 1796443105810,
+      "count": 4,
       "title": "Anthropic at AWS re:Invent 2026"
     },
     "d508542056d5": {
@@ -3842,8 +3338,8 @@
     },
     "f5cc3c0f2427": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796356707575,
-      "count": 6,
+      "lastSeen": 1796443105810,
+      "count": 7,
       "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development"
     },
     "d50f05435d6b": {
@@ -3854,56 +3350,56 @@
     },
     "c032838fb5a9": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903757,
-      "count": 3,
+      "lastSeen": 1796443105810,
+      "count": 4,
       "title": "Anthropic delays new Claude update out of fear it would be too dangerous"
     },
     "dd1637da983c": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796356707575,
-      "count": 6,
+      "lastSeen": 1796443105810,
+      "count": 7,
       "title": "Anthropic prepares new memory controls for Claude"
     },
     "a67c9a8a73cc": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903757,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography"
     },
     "9bb73d624b0f": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903757,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Q2 Holdings (QTWO) Embeds Anthropic’s Claude Code to Accelerate Digital Banking Integrations"
     },
     "7e29d3d9ede4": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903757,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic: The AI Model Moat Is Here"
     },
     "d71e38fdb8e3": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903757,
-      "count": 3,
+      "lastSeen": 1796443105810,
+      "count": 4,
       "title": "Startup founder claims Claude sabotages AI work 'at every stage'; Anthropic says: Yes, it sometimes "
     },
     "dd1e40052992": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796270302529,
-      "count": 3,
+      "lastSeen": 1796443105811,
+      "count": 4,
       "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier"
     },
     "5e73dfaa7b11": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903757,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Is Claude sabotaging people's work? Anthropic says no, and blames 'overcaution'"
     },
     "500fd768282f": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796356707575,
-      "count": 6,
+      "lastSeen": 1796443105810,
+      "count": 7,
       "title": "Anthropic's Dario Amodei calls for AI guardrails and delays Claude update"
     },
     "ac0d40f0999c": {
@@ -3914,14 +3410,14 @@
     },
     "cf4a5eb75cab": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903757,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Elon Musk Said He ‘Heard’ Anthropic Cracked 2048-Bit RSA Encryption, But The Upcoming Paper’s Leaked"
     },
     "19cdd3d24a7d": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796356707575,
-      "count": 6,
+      "lastSeen": 1796443105810,
+      "count": 7,
       "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?"
     },
     "1bf25d075bf3": {
@@ -3932,8 +3428,8 @@
     },
     "a88af6ea8c13": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903757,
-      "count": 3,
+      "lastSeen": 1796443105810,
+      "count": 4,
       "title": "What does Andrej Karpathy do at Anthropic? He leads a team using Claude to speed up AI training"
     },
     "52aac05cb08a": {
@@ -3956,8 +3452,8 @@
     },
     "decf08cdd420": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903757,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic’s Claude expands cyber defense reach to U.S. public sector security teams"
     },
     "c9f92c953407": {
@@ -3968,8 +3464,8 @@
     },
     "d54263c93e6c": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796356707576,
-      "count": 6,
+      "lastSeen": 1796443105810,
+      "count": 7,
       "title": "Anthropic.com Record $107.3 Billion IPO Highlights the Talent Behind Claude AI"
     },
     "0f4589efb625": {
@@ -3980,8 +3476,8 @@
     },
     "2e941e545e5e": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903757,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic is swapping third-party software for in-house tools, and Claude is doing much of the build"
     },
     "d93510f3bd57": {
@@ -3992,8 +3488,8 @@
     },
     "1e2aa83abe32": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903757,
-      "count": 4,
+      "lastSeen": 1796443105811,
+      "count": 5,
       "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Resea"
     },
     "8b144459342e": {
@@ -4034,8 +3530,8 @@
     },
     "aa49b79139f8": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796183903758,
-      "count": 4,
+      "lastSeen": 1796443105811,
+      "count": 5,
       "title": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’"
     },
     "ce4bf253e4ea": {
@@ -4046,8 +3542,8 @@
     },
     "cacebb93fcc8": {
       "firstSeen": 1796068209256,
-      "lastSeen": 1796356707576,
-      "count": 6,
+      "lastSeen": 1796443105811,
+      "count": 7,
       "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future qu"
     },
     "80a77c9ac48d": {
@@ -4142,8 +3638,8 @@
     },
     "90f26a0b4d85": {
       "firstSeen": 1796068209257,
-      "lastSeen": 1796068209257,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "Anthropic Is Winning The Enterprise AI Race. Here’s Why"
     },
     "4cb5eea8ad4f": {
@@ -4154,8 +3650,8 @@
     },
     "2dabef33cecb": {
       "firstSeen": 1796068209257,
-      "lastSeen": 1796183903757,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat"
     },
     "d2056df5d707": {
@@ -4166,26 +3662,26 @@
     },
     "2a28b30b0c37": {
       "firstSeen": 1796097502122,
-      "lastSeen": 1796356707575,
-      "count": 5,
+      "lastSeen": 1796443105810,
+      "count": 6,
       "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethere"
     },
     "da8b73b4fb8b": {
       "firstSeen": 1796097502122,
-      "lastSeen": 1796356707575,
-      "count": 5,
+      "lastSeen": 1796443105810,
+      "count": 6,
       "title": "Anthropic says it has cracked form of advanced data protection encryption"
     },
     "7492bcad4b9b": {
       "firstSeen": 1796097502122,
-      "lastSeen": 1796183903757,
-      "count": 3,
+      "lastSeen": 1796443105811,
+      "count": 4,
       "title": "Anthropic and OpenAI both want limits on AI — here's what that means for investors"
     },
     "d203fc71c609": {
       "firstSeen": 1796097502122,
-      "lastSeen": 1796356707575,
-      "count": 5,
+      "lastSeen": 1796443105810,
+      "count": 6,
       "title": "Anthropic Delays Next Claude Model, Wants Rivals to Follow"
     },
     "f61a79037f5f": {
@@ -4196,8 +3692,8 @@
     },
     "405964e5ffc7": {
       "firstSeen": 1796097502122,
-      "lastSeen": 1796183903757,
-      "count": 3,
+      "lastSeen": 1796443105810,
+      "count": 4,
       "title": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally—and a Software Downturn"
     },
     "6919233d1dd9": {
@@ -4208,8 +3704,8 @@
     },
     "a7e548acf56b": {
       "firstSeen": 1796097502122,
-      "lastSeen": 1796356707576,
-      "count": 5,
+      "lastSeen": 1796443105810,
+      "count": 6,
       "title": "Too Dangerous❗️Anthropic Delays New Claude AI Model Over Security Concerns"
     },
     "939a8ece69e1": {
@@ -4220,8 +3716,8 @@
     },
     "4bd9eaec3c3a": {
       "firstSeen": 1796097502122,
-      "lastSeen": 1796270302529,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic is getting rid of Claude Dispatch, but there's no reason to panic"
     },
     "33e8b09bc2d3": {
@@ -4232,20 +3728,20 @@
     },
     "313ddcdf4064": {
       "firstSeen": 1796097502122,
-      "lastSeen": 1796097502122,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "Anthropic's Claude finds attack on post-quantum cryptography"
     },
     "c2504501ce92": {
       "firstSeen": 1796097502122,
-      "lastSeen": 1796270302529,
-      "count": 4,
+      "lastSeen": 1796443105811,
+      "count": 5,
       "title": "Anthropic delays the training of its latest AI model over safety concerns"
     },
     "8e17569749ae": {
       "firstSeen": 1796097502122,
-      "lastSeen": 1796270302529,
-      "count": 4,
+      "lastSeen": 1796443105811,
+      "count": 5,
       "title": "Anthropic confirms major cryptography advance, dismisses fears of immediate security threat"
     },
     "7ce2d1ba94c1": {
@@ -4262,8 +3758,8 @@
     },
     "fea10e1d341d": {
       "firstSeen": 1796097502122,
-      "lastSeen": 1796270302529,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic’s Claude Discovers Lattice Algorithms With Practical Limits"
     },
     "ec67c93c7a49": {
@@ -4274,8 +3770,8 @@
     },
     "d5f046941a5e": {
       "firstSeen": 1796097502122,
-      "lastSeen": 1796356707575,
-      "count": 5,
+      "lastSeen": 1796443105810,
+      "count": 6,
       "title": "Cisco and Anthropic secure Claude Cowork with AI Defense"
     },
     "641c68f5ea9f": {
@@ -4322,32 +3818,32 @@
     },
     "f5b423d09b01": {
       "firstSeen": 1796183243292,
-      "lastSeen": 1796356707575,
-      "count": 4,
+      "lastSeen": 1796443105809,
+      "count": 5,
       "title": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'"
     },
     "b9510e0d31a1": {
       "firstSeen": 1796183243292,
-      "lastSeen": 1796356707575,
-      "count": 4,
+      "lastSeen": 1796443105809,
+      "count": 5,
       "title": "Anthropic's Claude discovers major cryptography breakthrough"
     },
     "fe280b9202ac": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707575,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat"
     },
     "4bc458ca33f0": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707575,
-      "count": 4,
+      "lastSeen": 1796443105809,
+      "count": 5,
       "title": "Anthropic Launches Claude App for Apple Watch"
     },
     "3e9121861f10": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707576,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic's models uncover potential cybersecurity weakness"
     },
     "e4bb6a08660a": {
@@ -4358,14 +3854,14 @@
     },
     "96ef5ea1904f": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707575,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic says it has found theoretical weaknesses in encryption technology"
     },
     "20f5411d8ddb": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707575,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "AWS is making Anthropic Claude available on-premises for the first time"
     },
     "bc551b7be484": {
@@ -4376,14 +3872,14 @@
     },
     "d34a71382ae4": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707575,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Why Anthropic Didn't Break RSA: The Quantum Encryption It Did \"Break\" Is Practically Useless"
     },
     "5edcb972f101": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707575,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic PBC (ANT) Wins New Enterprise And Compliance Clients For Claude AI"
     },
     "49860b010d93": {
@@ -4394,38 +3890,38 @@
     },
     "af2818068941": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707576,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic Finds Encryption Flaws Though No Immediate Threat"
     },
     "d338e46d3654": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796270302529,
-      "count": 3,
+      "lastSeen": 1796443105810,
+      "count": 4,
       "title": "AWS brings Anthropic’s Claude on-premises for the first time"
     },
     "2bfcbb97ac01": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796183903757,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "Google Gemini vs Anthropic Claude: Paid Search Battle - Alphabet (NASDAQ:GOOGL), Alphabet (NASDAQ:GO"
     },
     "c472180a5475": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707575,
-      "count": 4,
+      "lastSeen": 1796443105811,
+      "count": 5,
       "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical"
     },
     "a60f2f4b8aee": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707575,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic’s Claude finds theoretical way to crack complex data encryption"
     },
     "9a6da8999164": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796183903757,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "Anthropic Opens Claude Mythos 5.2 to Vetted Government Cyber Teams in AWS GovCloud"
     },
     "35f030bd5f5b": {
@@ -4436,14 +3932,14 @@
     },
     "3d13c0a110c1": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707576,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption"
     },
     "014ad9e767ff": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707576,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic has delayed its next Claude model by at least six weeks"
     },
     "3a3a4979daad": {
@@ -4454,8 +3950,8 @@
     },
     "86b2b6efa811": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707576,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic said Claude found a theoretical crack in post-quantum encryption"
     },
     "02b7f82afcac": {
@@ -4466,26 +3962,26 @@
     },
     "38dcb399569b": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796270302529,
-      "count": 3,
+      "lastSeen": 1796443105810,
+      "count": 4,
       "title": "Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock"
     },
     "3758f7a5e6c1": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796270302529,
-      "count": 3,
+      "lastSeen": 1796443105810,
+      "count": 4,
       "title": "Anthropic says Claude helped find an 18-year-old PXE flaw in EDK II"
     },
     "906e8c6910c0": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796270302529,
-      "count": 3,
+      "lastSeen": 1796443105810,
+      "count": 4,
       "title": "As rival Anthropic's researcher claims that Claude has solved world's most difficult Maths problem y"
     },
     "d8f73bcb5638": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796356707576,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Anthropic Stocks Rise 2.51% After Claude Finds Theoretical Post-Quantum Encryption Weaknesses"
     },
     "0fad20e3f68b": {
@@ -4502,8 +3998,8 @@
     },
     "1caf8ecdd956": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796270302529,
-      "count": 3,
+      "lastSeen": 1796443105811,
+      "count": 4,
       "title": "Anthropic Claude Discovers New Weaknesses in Lattice Cryptography"
     },
     "78644165bcc1": {
@@ -4574,8 +4070,8 @@
     },
     "2fd620cd90b4": {
       "firstSeen": 1796183243294,
-      "lastSeen": 1796356707575,
-      "count": 4,
+      "lastSeen": 1796443105810,
+      "count": 5,
       "title": "Microsoft’s AI CEO says Anthropic’s efforts to protect Claude’s feelings are ‘very dangerous’"
     },
     "a3d78f567fa5": {
@@ -4592,8 +4088,8 @@
     },
     "6ff93101c8d3": {
       "firstSeen": 1796183243294,
-      "lastSeen": 1796270302529,
-      "count": 3,
+      "lastSeen": 1796443105811,
+      "count": 4,
       "title": "Anthropic's Dario Amodei calls for AI safety legislation with 5 key features"
     },
     "1747e4ede994": {
@@ -4634,32 +4130,32 @@
     },
     "3a248ca09920": {
       "firstSeen": 1796183243294,
-      "lastSeen": 1796356707576,
-      "count": 4,
+      "lastSeen": 1796443105811,
+      "count": 5,
       "title": "Anthropic’s AI finds flaws in future-proof encryption"
     },
     "acf3bab7237d": {
       "firstSeen": 1796183243294,
-      "lastSeen": 1796183903757,
-      "count": 2,
+      "lastSeen": 1796443105811,
+      "count": 3,
       "title": "Google overtakes Anthropic in AI model spending on popular AI model marketplace"
     },
     "66ac5b668c8d": {
       "firstSeen": 1796183243294,
-      "lastSeen": 1796183903757,
-      "count": 2,
+      "lastSeen": 1796443105811,
+      "count": 3,
       "title": "Anthropic AI reveals major weakness in encryption that quantum computers can exploit"
     },
     "881f07b31aa4": {
       "firstSeen": 1796183243294,
-      "lastSeen": 1796270302529,
-      "count": 3,
+      "lastSeen": 1796443105811,
+      "count": 4,
       "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards"
     },
     "0b377b82cbab": {
       "firstSeen": 1796183243294,
-      "lastSeen": 1796183903758,
-      "count": 2,
+      "lastSeen": 1796443105811,
+      "count": 3,
       "title": "Anthropic sends ‘warning shot’ of cracks in advanced encryption"
     },
     "a938176dd369": {
@@ -4670,8 +4166,8 @@
     },
     "4dd24a736b3c": {
       "firstSeen": 1796183243294,
-      "lastSeen": 1796183903758,
-      "count": 2,
+      "lastSeen": 1796443105811,
+      "count": 3,
       "title": "Anthropic ‘can break advanced encryption’ designed to stop attacks"
     },
     "06732474d5db": {
@@ -4688,8 +4184,8 @@
     },
     "2f2d9cecb788": {
       "firstSeen": 1796183243294,
-      "lastSeen": 1796183903758,
-      "count": 2,
+      "lastSeen": 1796443105811,
+      "count": 3,
       "title": "Anthropic reportedly cracks encryption designed to withstand quantum computers"
     },
     "451446371737": {
@@ -4760,38 +4256,38 @@
     },
     "40f21fbbbcc9": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105809,
+      "count": 3,
       "title": "Before you hit that \"Thumbs Down\" button in Claude Desktop"
     },
     "092459928b3f": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105809,
+      "count": 3,
       "title": "Mods by Anthropic"
     },
     "1d1e401129aa": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105809,
+      "count": 3,
       "title": "Ask HN: Anthropic Persona ID check retention period and same-minute bans?"
     },
     "1e6e7537ba50": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "[cheaper-inference/OmniRoute] OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatib"
     },
     "ea851e3dd60a": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "Joint Statement Post Quantum Cryptography"
     },
     "e91e63481578": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "Security"
     },
     "96e95223aadd": {
@@ -4802,74 +4298,74 @@
     },
     "d815f3deb376": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI"
     },
     "a4859d6fd299": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "Finding logic bugs without general-purpose bug oracles"
     },
     "74f36f671767": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "Capital Group Is Plugging In to Anthropic’s Claude for Financial Advisors"
     },
     "0c5c21c119b8": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage"
     },
     "6d2f8659e2ab": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "AWS and Anthropic bring Claude AI models to on-premises data centers"
     },
     "06a74f0c1147": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data"
     },
     "9812ef05df1c": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "AWS and Anthropic team up to bring Claude to AWS’ on-prem AI offering"
     },
     "3989b629103f": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactica"
     },
     "c60d32a636e0": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ)"
     },
     "012d61efc360": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707575,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "Anthropic Study Links Intentional Claude Use to Higher Wellbeing"
     },
     "82838a8d1120": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707576,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "Anthropic Launches Claude App for Apple Watch With Voice Conversations"
     },
     "93a407f7ac7f": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707576,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "Anthropic's Claude AI Proves Riemann Hypothesis With Mathematician"
     },
     "24232c6126a1": {
@@ -4880,14 +4376,14 @@
     },
     "34fa0e749c8f": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796270302529,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "Anthropic delays pretraining of its next models by at least 6 weeks"
     },
     "031787426776": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707576,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "AWS will run Anthropic’s Claude on-premises in customers’ data centres"
     },
     "0042b9d93270": {
@@ -4904,8 +4400,8 @@
     },
     "161fb33e4e23": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707576,
-      "count": 2,
+      "lastSeen": 1796443105810,
+      "count": 3,
       "title": "Anthropic brings Claude to Apple Watch with its first watchOS app"
     },
     "92dc19adc73b": {
@@ -4970,8 +4466,8 @@
     },
     "c2c11f803296": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796270302529,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "Anthropic’s AI has poked new holes in global cyber security. How worried should we be?"
     },
     "a2f7229ec54b": {
@@ -4982,14 +4478,14 @@
     },
     "94e4aa2eecc9": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707576,
-      "count": 2,
+      "lastSeen": 1796443105811,
+      "count": 3,
       "title": "AWS and Anthropic bring frontier AI to customers’ on-premises environments"
     },
     "8a58a32c7627": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707576,
-      "count": 2,
+      "lastSeen": 1796443105811,
+      "count": 3,
       "title": "Anthropic Wellbeing Study: Does Claude Use Hurt You?"
     },
     "3f5e39477fdc": {
@@ -5000,20 +4496,20 @@
     },
     "280aaa7433f7": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707576,
-      "count": 2,
+      "lastSeen": 1796443105811,
+      "count": 3,
       "title": "Claude AI models might have figured out how to beat encryption"
     },
     "156539ca40cd": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707576,
-      "count": 2,
+      "lastSeen": 1796443105811,
+      "count": 3,
       "title": "Anthropic study of 2,000 Claude users finds how people use AI matters more than how much"
     },
     "049a3a1d1904": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707576,
-      "count": 2,
+      "lastSeen": 1796443105811,
+      "count": 3,
       "title": "Anthropic’s AI quantum findings put future encryption under scrutiny"
     },
     "906d56aef9ca": {
@@ -5036,8 +4532,8 @@
     },
     "1bf8be3aefd4": {
       "firstSeen": 1796270302529,
-      "lastSeen": 1796356707576,
-      "count": 2,
+      "lastSeen": 1796443105811,
+      "count": 3,
       "title": "Claude comes to Apple Watch as voice-powered AI assistant"
     },
     "81f857e7b048": {
@@ -5066,80 +4562,80 @@
     },
     "a38a81ebe68e": {
       "firstSeen": 1796356707574,
-      "lastSeen": 1796356707574,
-      "count": 1,
+      "lastSeen": 1796443105809,
+      "count": 2,
       "title": "Anthropic posts Claude's claimed disproof of invariant subspace problem"
     },
     "8cb446c46f3d": {
       "firstSeen": 1796356707575,
-      "lastSeen": 1796356707575,
-      "count": 1,
+      "lastSeen": 1796443105809,
+      "count": 2,
       "title": "Wellbeing and AI use: A study of 2k Claude users"
     },
     "97b3e2bc076b": {
       "firstSeen": 1796356707575,
-      "lastSeen": 1796356707575,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "Looking back on the 2026 midterms"
     },
     "421768feeefe": {
       "firstSeen": 1796356707575,
-      "lastSeen": 1796356707575,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "Containing AI agents with honeytokens"
     },
     "78ce37bd9c52": {
       "firstSeen": 1796356707575,
-      "lastSeen": 1796356707575,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "After Musk’s RSA rumor, Anthropic says unreleased Claude found a theoretical post-quantum attack"
     },
     "f6bae0d4945a": {
       "firstSeen": 1796356707575,
-      "lastSeen": 1796356707575,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "Anthropic & AWS: Running Claude on AWS AI Factories"
     },
     "588d502b6115": {
       "firstSeen": 1796356707575,
-      "lastSeen": 1796356707575,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "Anthropic Has a Path to Be the Next Apple. There’s a Darker Path Too."
     },
     "f5971c8912a3": {
       "firstSeen": 1796356707575,
-      "lastSeen": 1796356707575,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "AWS, Anthropic Bring Claude Models On Premises via AWS AI Factories"
     },
     "c4454b99d334": {
       "firstSeen": 1796356707575,
-      "lastSeen": 1796356707575,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "Anthropic Stock Trends Overnight as Claude-Parent Set to Join Nasdaq 100"
     },
     "07ed228e412e": {
       "firstSeen": 1796356707575,
-      "lastSeen": 1796356707575,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "Anthropic says study shows its users are as happy as non-AI users"
     },
     "1b4b18e5f8dd": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "AWS puts Anthropic's Claude in customer data centres for first time"
     },
     "1a6695e14c3d": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "AWS & Anthropic Partner for Claude in Customer Data Centres"
     },
     "59d482634976": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "Anthropic Claude Now Available in Enterprise Data Centers"
     },
     "4b9cbb492317": {
@@ -5150,20 +4646,20 @@
     },
     "6e46db49d771": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "Intentional Claude users report higher well-being, Anthropic study finds"
     },
     "4b9995b9033b": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "Anthropic launches Claude app for Apple Watch with wrist-based voice control"
     },
     "4005e9f87379": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "Reco Extends Anthropic Claude Security Across Enterprise Agent Ecosystems"
     },
     "c9b68941b671": {
@@ -5180,14 +4676,14 @@
     },
     "868b8a168631": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "Anthropic’s Claude study: AI hours don’t tell the whole wellbeing story"
     },
     "2b267f77060b": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105810,
+      "count": 2,
       "title": "Anthropic Says Its A.I. Found a Theoretical Way to Crack Certain Advanced Encryption Systems. Here's"
     },
     "b1a6ebd379ac": {
@@ -5210,8 +4706,8 @@
     },
     "2e10cb4f4ff5": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "Police raid South Korean man's home over threat to Claude AI chatbot"
     },
     "dc0cbc682ec1": {
@@ -5234,8 +4730,8 @@
     },
     "38249e5e6a1d": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "Claude Midterms 2026: 10% Political Chats on Election Day"
     },
     "b5b68fd94219": {
@@ -5258,8 +4754,8 @@
     },
     "461f76dd560a": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "Claude AI Ethereum Price Prediction: $2,300 by 2027?"
     },
     "860df61567b1": {
@@ -5270,20 +4766,20 @@
     },
     "2efb7fb81ad9": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "Anthropic's AI Found A Quantum Algorithm Unexpectedly"
     },
     "213413b4573d": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "Anthropic Stock Surges 44% in Six Sessions as AI Encryption Concerns Grow"
     },
     "f1bf202b44db": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "Anthropic Claude Wellbeing Study and Intentional Use"
     },
     "c81790ab73bf": {
@@ -5294,14 +4790,14 @@
     },
     "f8ba72d228a3": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "GTA 6 PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit"
     },
     "76a3ec6c93b8": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "OpenAI, Anthropic, Google and Apple warn world to adopt advanced encryption as AI advances: ‘Do not "
     },
     "73074206ce2b": {
@@ -5354,20 +4850,20 @@
     },
     "29f8a4392980": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "T. Rowe Price raises $880M for late-stage startups"
     },
     "0aee576751fa": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony"
     },
     "c6df0001352b": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796356707576,
-      "count": 1,
+      "lastSeen": 1796443105811,
+      "count": 2,
       "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption"
     },
     "080c19174f89": {
@@ -5375,7 +4871,139 @@
       "lastSeen": 1796356707576,
       "count": 1,
       "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账"
+    },
+    "5168b95d25dc": {
+      "firstSeen": 1796443105810,
+      "lastSeen": 1796443105810,
+      "count": 1,
+      "title": "Is Anyone at Anthropic Listening?"
+    },
+    "53d56ff37a2a": {
+      "firstSeen": 1796443105810,
+      "lastSeen": 1796443105810,
+      "count": 1,
+      "title": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute"
+    },
+    "24ab97282cef": {
+      "firstSeen": 1796443105810,
+      "lastSeen": 1796443105810,
+      "count": 1,
+      "title": "Claim Ready Brings Household Financial Risk Intelligence to Anthropic's Claude"
+    },
+    "f5ead25884c4": {
+      "firstSeen": 1796443105810,
+      "lastSeen": 1796443105810,
+      "count": 1,
+      "title": "Anthropic rolling out a new look for Claude on the web"
+    },
+    "fb3722fa427a": {
+      "firstSeen": 1796443105810,
+      "lastSeen": 1796443105810,
+      "count": 1,
+      "title": "Anthropic is delaying its next Claude model"
+    },
+    "eb457ea9fc59": {
+      "firstSeen": 1796443105810,
+      "lastSeen": 1796443105810,
+      "count": 1,
+      "title": "Anthropic Adds Pre-Storage File Checks to Claude Enterprise"
+    },
+    "dc4d8888c453": {
+      "firstSeen": 1796443105810,
+      "lastSeen": 1796443105810,
+      "count": 1,
+      "title": "Anthropic’s Claude Now Connects Microsoft Excel, PowerPoint Workflows"
+    },
+    "74a0e7fba174": {
+      "firstSeen": 1796443105810,
+      "lastSeen": 1796443105810,
+      "count": 1,
+      "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet"
+    },
+    "3006cccdab05": {
+      "firstSeen": 1796443105810,
+      "lastSeen": 1796443105810,
+      "count": 1,
+      "title": "Enterprises can now run Anthropic's Claude inside their own data centers"
+    },
+    "56eafceb0792": {
+      "firstSeen": 1796443105810,
+      "lastSeen": 1796443105810,
+      "count": 1,
+      "title": "How does Anthropic make money? Mostly from businesses paying per use of Claude"
+    },
+    "6cbeb9c4bb9f": {
+      "firstSeen": 1796443105810,
+      "lastSeen": 1796443105810,
+      "count": 1,
+      "title": "Anthropic Shares Claude Loss Data to Inform AI Speed Limits"
+    },
+    "f524b7edd73b": {
+      "firstSeen": 1796443105811,
+      "lastSeen": 1796443105811,
+      "count": 1,
+      "title": "AI users as satisfied with life as general public, Anthropic study says"
+    },
+    "ee3718081a2d": {
+      "firstSeen": 1796443105811,
+      "lastSeen": 1796443105811,
+      "count": 1,
+      "title": "Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors"
+    },
+    "46074bc3e5f7": {
+      "firstSeen": 1796443105811,
+      "lastSeen": 1796443105811,
+      "count": 1,
+      "title": "Helpful, Honest, and Harmless Robots"
+    },
+    "ca5cda0cdce7": {
+      "firstSeen": 1796443105811,
+      "lastSeen": 1796443105811,
+      "count": 1,
+      "title": "Anthropic bets AI could reshape the drug industry within a decade"
+    },
+    "f9421fbfec26": {
+      "firstSeen": 1796443105811,
+      "lastSeen": 1796443105811,
+      "count": 1,
+      "title": "Anthropic Says 10% of US Claude Chats on Election Day Discussed Politics, 73% of Judicial-Race Users"
+    },
+    "2cc9acbb802c": {
+      "firstSeen": 1796443105811,
+      "lastSeen": 1796443105811,
+      "count": 1,
+      "title": "Anthropic Is Calling for an Industry Slowdown — Selectively"
+    },
+    "6299c332a49a": {
+      "firstSeen": 1796443105811,
+      "lastSeen": 1796443105811,
+      "count": 1,
+      "title": "Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks"
+    },
+    "67c8fedf7bbe": {
+      "firstSeen": 1796443105811,
+      "lastSeen": 1796443105811,
+      "count": 1,
+      "title": "Here’s how AI is hijacking the drug industry from the inside"
+    },
+    "b7639217aed6": {
+      "firstSeen": 1796443105811,
+      "lastSeen": 1796443105811,
+      "count": 1,
+      "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售"
+    },
+    "8b828bf02258": {
+      "firstSeen": 1796443105811,
+      "lastSeen": 1796443105811,
+      "count": 1,
+      "title": "Anthropic和OpenAI料将面临欧盟正式调查，涉AI智能体突破测试环境"
+    },
+    "180edcd23f77": {
+      "firstSeen": 1796443105811,
+      "lastSeen": 1796443105811,
+      "count": 1,
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘"
     }
   },
-  "lastRun": "2026-12-04T03:58:35.210Z"
+  "lastRun": "2026-12-05T03:58:28.963Z"
 }
