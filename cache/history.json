@@ -2,26 +2,26 @@
   "items": {
     "8dd895f20081": {
       "firstSeen": 1779288344794,
-      "lastSeen": 1796529502251,
-      "count": 218,
+      "lastSeen": 1796572911355,
+      "count": 219,
       "title": "[affaan-m/ECC] The agent harness performance optimization system. Skills, instincts, memory, securit"
     },
     "c4226b4c03ee": {
       "firstSeen": 1779288344794,
-      "lastSeen": 1796529502251,
-      "count": 219,
+      "lastSeen": 1796572911355,
+      "count": 220,
       "title": "[thedotmack/claude-mem] Persistent Context Across Sessions for Every Agent –  Captures everything yo"
     },
     "e4f9223f5cc0": {
       "firstSeen": 1779288344794,
-      "lastSeen": 1796529502251,
-      "count": 219,
+      "lastSeen": 1796572911355,
+      "count": 220,
       "title": "[shanraisshan/claude-code-best-practice] from vibe coding to agentic engineering - practice makes cl"
     },
     "a15bca80d84b": {
       "firstSeen": 1783051106348,
-      "lastSeen": 1796529502251,
-      "count": 173,
+      "lastSeen": 1796572911355,
+      "count": 174,
       "title": "[hesreallyhim/awesome-claude-code] A hand-picked collection of the finest of resources for the most "
     },
     "eec2c3d676f9": {
@@ -38,14 +38,14 @@
     },
     "bccd1749fc2f": {
       "firstSeen": 1792555100866,
-      "lastSeen": 1796529502251,
-      "count": 60,
+      "lastSeen": 1796572911356,
+      "count": 61,
       "title": "Announcements"
     },
     "9f034b639487": {
       "firstSeen": 1792555100866,
-      "lastSeen": 1796529502251,
-      "count": 60,
+      "lastSeen": 1796572911356,
+      "count": 61,
       "title": "Features"
     },
     "1fa55a84548e": {
@@ -86,8 +86,8 @@
     },
     "0d82ac447850": {
       "firstSeen": 1794023903385,
-      "lastSeen": 1796529502251,
-      "count": 42,
+      "lastSeen": 1796572911355,
+      "count": 43,
       "title": "[asgeirtj/system_prompts_leaks] Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidde"
     },
     "21046a33c668": {
@@ -98,8 +98,8 @@
     },
     "9c1c817a8d69": {
       "firstSeen": 1794369503616,
-      "lastSeen": 1796183903757,
-      "count": 33,
+      "lastSeen": 1796572911356,
+      "count": 34,
       "title": "Roadshow Launch"
     },
     "dfe8dfb700a3": {
@@ -110,8 +110,8 @@
     },
     "f5cbc46b1579": {
       "firstSeen": 1794542303276,
-      "lastSeen": 1796529502251,
-      "count": 35,
+      "lastSeen": 1796572911356,
+      "count": 36,
       "title": "[anthropics/claude-plugins-official] Official, Anthropic-managed directory of high quality Claude Co"
     },
     "010253ddd3e6": {
@@ -119,12 +119,6 @@
       "lastSeen": 1795838304080,
       "count": 22,
       "title": "Anthropic Claude down: Why it said it was unable to authenticate code"
-    },
-    "b2549e837652": {
-      "firstSeen": 1794801504310,
-      "lastSeen": 1795319902619,
-      "count": 10,
-      "title": "Anthropic's Claude Fable 5.2 doesn't generate images, it paints them"
     },
     "c6bd64eb51e1": {
       "firstSeen": 1794801504310,
@@ -296,8 +290,8 @@
     },
     "845132b78a38": {
       "firstSeen": 1795060702730,
-      "lastSeen": 1796443105810,
-      "count": 25,
+      "lastSeen": 1796572911356,
+      "count": 26,
       "title": "Anthropic Prices Initial Public Offering"
     },
     "a2d1a4f395c5": {
@@ -414,12 +408,6 @@
       "count": 8,
       "title": "Anthropic (ANT) Adds New Claude Integrations As Post IPO Enterprise Traction Builds"
     },
-    "5d6f617962eb": {
-      "firstSeen": 1795104627313,
-      "lastSeen": 1795319902619,
-      "count": 4,
-      "title": "Is Claude-maker Anthropic going public just as the AI bubble bursts?"
-    },
     "cf256dd875f3": {
       "firstSeen": 1795104627313,
       "lastSeen": 1795665505561,
@@ -462,12 +450,6 @@
       "count": 4,
       "title": "Anthropic raises USD 81.3 Billion in record-breaking IPO, valuing Claude maker at USD 1.5 trillion"
     },
-    "bb9f514f9cfc": {
-      "firstSeen": 1795104627313,
-      "lastSeen": 1795319902620,
-      "count": 4,
-      "title": "Anthropic IPO: 'We care as much about the people who don't use Claude'"
-    },
     "74fdcfb883eb": {
       "firstSeen": 1795104627313,
       "lastSeen": 1795713962442,
@@ -479,12 +461,6 @@
       "lastSeen": 1795751904995,
       "count": 10,
       "title": "Anthropic IPO Date: Investor Timeline, Valuation and Expectations"
-    },
-    "0dc2441710aa": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795319902620,
-      "count": 3,
-      "title": "Anthropic to debut on Wall Street with a $1.5 trillion valuation in the biggest IPO of all time"
     },
     "0672854f505f": {
       "firstSeen": 1795104627314,
@@ -515,12 +491,6 @@
       "lastSeen": 1795628541877,
       "count": 6,
       "title": "Anthropic’s Record-Breaking IPO Highlights the AI Giant’s Worst Enemy—Itself"
-    },
-    "5e1272fe0fea": {
-      "firstSeen": 1795104627314,
-      "lastSeen": 1795319902621,
-      "count": 4,
-      "title": "Sam Altman罕见发声：我不担心Anthropic先上市，市场上不缺投资者"
     },
     "68718613d24d": {
       "firstSeen": 1795147104271,
@@ -588,12 +558,6 @@
       "count": 6,
       "title": "Anthropic starts trading in the US after blockbuster IPO"
     },
-    "44856e03298a": {
-      "firstSeen": 1795147104272,
-      "lastSeen": 1795319902619,
-      "count": 3,
-      "title": "Amazon’s $18B bet on Anthropic tops $200B, for a moment, in the Claude maker’s historic market debut"
-    },
     "fd77c2a388fa": {
       "firstSeen": 1795147104272,
       "lastSeen": 1795665505561,
@@ -660,12 +624,6 @@
       "count": 4,
       "title": "What to Know About Anthropic’s Record-Setting IPO"
     },
-    "20b991734528": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795319902621,
-      "count": 3,
-      "title": "Apple may be developing its own AI agent that runs your Mac"
-    },
     "614e03fd6984": {
       "firstSeen": 1795147104273,
       "lastSeen": 1795628541877,
@@ -677,12 +635,6 @@
       "lastSeen": 1795492708629,
       "count": 2,
       "title": "Anthropic’s IPO could deliver $156B to charity"
-    },
-    "615c2e44b0bf": {
-      "firstSeen": 1795147104273,
-      "lastSeen": 1795319902621,
-      "count": 3,
-      "title": "8点1氪丨Anthropic上市首日暴涨17%；宗馥莉原“心腹”起诉娃哈哈；OpenAI进军手机领域"
     },
     "4cf27a2cc109": {
       "firstSeen": 1795233503970,
@@ -704,8 +656,8 @@
     },
     "0ecbe4a51430": {
       "firstSeen": 1795233503970,
-      "lastSeen": 1796529502251,
-      "count": 23,
+      "lastSeen": 1796572911356,
+      "count": 24,
       "title": "Ipo Close"
     },
     "df0655f524ba": {
@@ -743,12 +695,6 @@
       "lastSeen": 1795799096057,
       "count": 12,
       "title": "Anthropic Mathematician Says AI Has Solved the Most Famous Problem in Math"
-    },
-    "2af5837c7bed": {
-      "firstSeen": 1795233503970,
-      "lastSeen": 1795319902619,
-      "count": 2,
-      "title": "Anthropic Mathematician Claims to Solve Riemann Hypothesis With Help From Claude"
     },
     "108320ec2986": {
       "firstSeen": 1795233503970,
@@ -894,12 +840,6 @@
       "count": 8,
       "title": "Claude helps Anthropic mathematician solve a 'sacred object in mathematics' — the 167-year-old Riema"
     },
-    "56e0e8c1196d": {
-      "firstSeen": 1795233503971,
-      "lastSeen": 1795319902620,
-      "count": 2,
-      "title": "Take-Two Interactive vs. Anthropic: Which Market-Moving Stock Is the Better Buy?"
-    },
     "86a673fd0292": {
       "firstSeen": 1795233503971,
       "lastSeen": 1795459923421,
@@ -954,18 +894,6 @@
       "count": 4,
       "title": "Riemann hypothesis proof claimed by Anthropic mathematician using Claude"
     },
-    "cd8c34411fc3": {
-      "firstSeen": 1795233503971,
-      "lastSeen": 1795319902620,
-      "count": 2,
-      "title": "Anthropic opens 34% above IPO price after $81.34bn offering"
-    },
-    "62ee4a8f362d": {
-      "firstSeen": 1795233503971,
-      "lastSeen": 1795319902621,
-      "count": 2,
-      "title": "Anthropic mathematician says AI helped solve one of math's most famous unsolved problems"
-    },
     "42edc3996fd2": {
       "firstSeen": 1795233503971,
       "lastSeen": 1795406302037,
@@ -977,12 +905,6 @@
       "lastSeen": 1795713962442,
       "count": 8,
       "title": "Anthropic mathematician claims to have solved 167-year-old Riemann Hypothesis using Claude AI"
-    },
-    "9f6c1115cf78": {
-      "firstSeen": 1795233503971,
-      "lastSeen": 1795319902620,
-      "count": 2,
-      "title": "Anthropic's record Nasdaq IPO puts AI drug discovery in the spotlight"
     },
     "71644d20af9d": {
       "firstSeen": 1795233503971,
@@ -1013,18 +935,6 @@
       "lastSeen": 1795406302037,
       "count": 3,
       "title": "Riemann hypothesis: Anthropic mathematician claims AI solved 167-year-old problem"
-    },
-    "430808177b7e": {
-      "firstSeen": 1795233503971,
-      "lastSeen": 1795319902620,
-      "count": 2,
-      "title": "Legal Beat: Elvis Presley Estate Sues Anthropic A.I."
-    },
-    "e7b18b805888": {
-      "firstSeen": 1795233503971,
-      "lastSeen": 1795319902621,
-      "count": 2,
-      "title": "Newsom Proposes AI ‘Kill Switch’ to Block Dangerous OpenAI, Anthropic Releases"
     },
     "298dc7b58abf": {
       "firstSeen": 1795233503971,
@@ -1158,30 +1068,6 @@
       "count": 3,
       "title": "Anthropic Employee Claims To Have Proven The Most Famous Math Problem Using Claude"
     },
-    "9f703fb2ea1f": {
-      "firstSeen": 1795319902620,
-      "lastSeen": 1795319902620,
-      "count": 1,
-      "title": "Anthropic's $2 Trillion IPO Sparks Debate: Can AI Deliver Returns?"
-    },
-    "5341137ae654": {
-      "firstSeen": 1795319902620,
-      "lastSeen": 1795319902620,
-      "count": 1,
-      "title": "Anthropic mathematician claims Claude helped prove the Riemann Hypothesis"
-    },
-    "a1e0288697b6": {
-      "firstSeen": 1795319902620,
-      "lastSeen": 1795319902620,
-      "count": 1,
-      "title": "Anthropic worker claims to have cracked unsolved math problem with the help of AI"
-    },
-    "f103c70e379d": {
-      "firstSeen": 1795319902620,
-      "lastSeen": 1795319902620,
-      "count": 1,
-      "title": "Anthropic Mathematician Levent Alpöge Claims Claude Proof of Riemann Hypothesis: how 5 outlets frame"
-    },
     "e8b1994003ea": {
       "firstSeen": 1795319902620,
       "lastSeen": 1795799096057,
@@ -1205,12 +1091,6 @@
       "lastSeen": 1795406302037,
       "count": 2,
       "title": "Anthropic Mathematician Says He and Claude Cracked the Riemann Hypothesis; Proof Released Only as Le"
-    },
-    "7b2dd6d3c474": {
-      "firstSeen": 1795319902620,
-      "lastSeen": 1795319902620,
-      "count": 1,
-      "title": "Howard Marks warns OpenAI and Anthropic their AI lead may not last"
     },
     "4d45e7d5ef3c": {
       "firstSeen": 1795319902620,
@@ -1241,18 +1121,6 @@
       "lastSeen": 1795459923420,
       "count": 3,
       "title": "Anthropic worker claims to have solved famed maths problem using AI"
-    },
-    "48bb59b090d6": {
-      "firstSeen": 1795319902621,
-      "lastSeen": 1795319902621,
-      "count": 1,
-      "title": "Can Anthropic afford to put safety first?"
-    },
-    "4d36696d0489": {
-      "firstSeen": 1795319902621,
-      "lastSeen": 1795319902621,
-      "count": 1,
-      "title": "Claude宣称攻克黎曼猜想数小时后，斯坦福数学家公布纯人类证明"
     },
     "cc3b8a988308": {
       "firstSeen": 1795406302036,
@@ -3584,14 +3452,14 @@
     },
     "f5b423d09b01": {
       "firstSeen": 1796183243292,
-      "lastSeen": 1796529502251,
-      "count": 6,
+      "lastSeen": 1796572911355,
+      "count": 7,
       "title": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'"
     },
     "b9510e0d31a1": {
       "firstSeen": 1796183243292,
-      "lastSeen": 1796529502251,
-      "count": 6,
+      "lastSeen": 1796572911355,
+      "count": 7,
       "title": "Anthropic's Claude discovers major cryptography breakthrough"
     },
     "fe280b9202ac": {
@@ -3602,8 +3470,8 @@
     },
     "4bc458ca33f0": {
       "firstSeen": 1796183243293,
-      "lastSeen": 1796529502251,
-      "count": 6,
+      "lastSeen": 1796572911355,
+      "count": 7,
       "title": "Anthropic Launches Claude App for Apple Watch"
     },
     "3e9121861f10": {
@@ -4022,38 +3890,38 @@
     },
     "40f21fbbbcc9": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796529502251,
-      "count": 4,
+      "lastSeen": 1796572911355,
+      "count": 5,
       "title": "Before you hit that \"Thumbs Down\" button in Claude Desktop"
     },
     "092459928b3f": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796529502251,
-      "count": 4,
+      "lastSeen": 1796572911355,
+      "count": 5,
       "title": "Mods by Anthropic"
     },
     "1d1e401129aa": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796529502251,
-      "count": 4,
+      "lastSeen": 1796572911355,
+      "count": 5,
       "title": "Ask HN: Anthropic Persona ID check retention period and same-minute bans?"
     },
     "1e6e7537ba50": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796529502251,
-      "count": 4,
+      "lastSeen": 1796572911355,
+      "count": 5,
       "title": "[cheaper-inference/OmniRoute] OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatib"
     },
     "ea851e3dd60a": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796529502251,
-      "count": 4,
+      "lastSeen": 1796572911356,
+      "count": 5,
       "title": "Joint Statement Post Quantum Cryptography"
     },
     "e91e63481578": {
       "firstSeen": 1796270302528,
-      "lastSeen": 1796529502251,
-      "count": 4,
+      "lastSeen": 1796572911356,
+      "count": 5,
       "title": "Security"
     },
     "96e95223aadd": {
@@ -4328,14 +4196,14 @@
     },
     "a38a81ebe68e": {
       "firstSeen": 1796356707574,
-      "lastSeen": 1796529502251,
-      "count": 3,
+      "lastSeen": 1796572911355,
+      "count": 4,
       "title": "Anthropic posts Claude's claimed disproof of invariant subspace problem"
     },
     "8cb446c46f3d": {
       "firstSeen": 1796356707575,
-      "lastSeen": 1796529502251,
-      "count": 3,
+      "lastSeen": 1796572911355,
+      "count": 4,
       "title": "Wellbeing and AI use: A study of 2k Claude users"
     },
     "97b3e2bc076b": {
@@ -4616,20 +4484,20 @@
     },
     "29f8a4392980": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796529502252,
-      "count": 3,
+      "lastSeen": 1796572911356,
+      "count": 4,
       "title": "T. Rowe Price raises $880M for late-stage startups"
     },
     "0aee576751fa": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796529502252,
-      "count": 3,
+      "lastSeen": 1796572911356,
+      "count": 4,
       "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony"
     },
     "c6df0001352b": {
       "firstSeen": 1796356707576,
-      "lastSeen": 1796529502252,
-      "count": 3,
+      "lastSeen": 1796572911356,
+      "count": 4,
       "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption"
     },
     "080c19174f89": {
@@ -4748,14 +4616,14 @@
     },
     "67c8fedf7bbe": {
       "firstSeen": 1796443105811,
-      "lastSeen": 1796529502252,
-      "count": 2,
+      "lastSeen": 1796572911356,
+      "count": 3,
       "title": "Here’s how AI is hijacking the drug industry from the inside"
     },
     "b7639217aed6": {
       "firstSeen": 1796443105811,
-      "lastSeen": 1796529502252,
-      "count": 2,
+      "lastSeen": 1796572911356,
+      "count": 3,
       "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售"
     },
     "8b828bf02258": {
@@ -4766,14 +4634,14 @@
     },
     "180edcd23f77": {
       "firstSeen": 1796443105811,
-      "lastSeen": 1796529502252,
-      "count": 2,
+      "lastSeen": 1796572911356,
+      "count": 3,
       "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘"
     },
     "a29b99cf86ce": {
       "firstSeen": 1796529502251,
-      "lastSeen": 1796529502251,
-      "count": 1,
+      "lastSeen": 1796572911356,
+      "count": 2,
       "title": "Joint Statement Cryptography"
     },
     "85906334dd9c": {
@@ -4832,26 +4700,26 @@
     },
     "58298f9423e0": {
       "firstSeen": 1796529502252,
-      "lastSeen": 1796529502252,
-      "count": 1,
+      "lastSeen": 1796572911356,
+      "count": 2,
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
     },
     "835061d2fffb": {
       "firstSeen": 1796529502252,
-      "lastSeen": 1796529502252,
-      "count": 1,
+      "lastSeen": 1796572911356,
+      "count": 2,
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
     },
     "1e4b5358a165": {
       "firstSeen": 1796529502252,
-      "lastSeen": 1796529502252,
-      "count": 1,
+      "lastSeen": 1796572911356,
+      "count": 2,
       "title": "Claude预训练loss曲线公开！烧掉的算力远低预期"
     },
     "ef5fcc3d43a8": {
       "firstSeen": 1796529502252,
-      "lastSeen": 1796529502252,
-      "count": 1,
+      "lastSeen": 1796572911356,
+      "count": 2,
       "title": "Claude之父：黄仁勋是个贪婪的人"
     },
     "2efd99fa953c": {
@@ -4861,5 +4729,5 @@
       "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年"
     }
   },
-  "lastRun": "2026-12-06T03:58:24.910Z"
+  "lastRun": "2026-12-06T16:01:53.073Z"
 }
